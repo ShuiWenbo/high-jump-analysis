@@ -3,7 +3,9 @@
 > [!WARNING]
 > **三维分析建模仍存在问题，请勿作为技术参考。** 人体比例、触地位置、弧线助跑、腾空轨迹及过杆净空均可能出现明显误差。请以原视频为准，勿据此评价技术、判断成绩或制定训练计划。
 
-[打开跃析网站](https://shuiwenbo.github.io/high-jump-analysis/) · [地面标定指南](CALIBRATION.md)
+**在线访问 [https://shuiwenbo.github.io/high-jump-analysis/](https://shuiwenbo.github.io/high-jump-analysis/)**
+
+无需安装，打开网页即可使用。查看[地面标定指南](CALIBRATION.md)。
 
 首页可直接打开「技术 1」和「技术 2」。两段视频的运动员身高均为 173 cm，杆高均为 161 cm。演示附带姿态分析结果和 90 fps 回放。缺少实测地面坐标，演示的三维助跑仅作示意。
 
@@ -17,7 +19,7 @@
 
 本机单机位背越式视频复盘工具。已在 Apple Silicon、Python 3.13、Node 24 与 Chrome 环境中测试。需安装 FFmpeg 和 FFprobe。
 
-首次安装运行 `./setup.sh`。已安装时双击 `start.command`，浏览器访问 http://127.0.0.1:8765 。关闭服务按 Ctrl+C。开发时运行后端后可另开终端执行 `npm run dev`。生产前端用 `npm run build` 更新。
+首次安装运行 `./setup.sh`。已安装时双击 `start.command`，待服务启动后，在同一台电脑的浏览器中打开终端显示的本机地址。关闭服务按 Ctrl+C。开发时运行后端后可另开终端执行 `npm run dev`。生产前端用 `npm run build` 更新。
 
 ## 使用
 
